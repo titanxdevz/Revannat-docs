@@ -1,0 +1,12 @@
+{
+  "name": "revanant-docs",
+  "version": "1.0.0",
+  "scripts": {
+    "docs:gen": "node scripts/extract-commands.js",
+    "docs:dev": "npm run docs:gen && npx retypeapp start",
+    "docs:build": "npm run docs:gen && npx retypeapp build"
+  },
+  "devDependencies": {
+    "retypeapp": "latest"
+  }
+}

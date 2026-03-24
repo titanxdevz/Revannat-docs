@@ -1,0 +1,25 @@
+{
+  "branding": {
+    "color": "#e60000",
+    "title": "Revanant"
+  },
+  "title": "Revanant",
+  "url": "https://revanant.com",
+  "links": [
+    {
+      "text": "Support Server",
+      "link": "https://discord.gg/saiyaara",
+      "icon": "shield"
+    },
+    {
+      "text": "Invite Bot",
+      "link": "https://discord.com/oauth2/authorize?client_id=1477510214457626634&permissions=8&scope=bot",
+      "icon": "link"
+    }
+  ],
+  "footer": {
+    "copyright": "&copy; 2026 Revanant Bot."
+  },
+  "input": "docs",
+  "output": "public"
+}
